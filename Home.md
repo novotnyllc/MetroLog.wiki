@@ -6,7 +6,7 @@ Targets
 
 Base target types
 ---
-Target - 
+[Target] - 
 
 SyncTarget - 
 
