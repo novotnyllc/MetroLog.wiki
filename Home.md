@@ -3,10 +3,15 @@ Principles
 
 Targets
 ===
+DebugTarget - 
+
+EtwTarget -
+
+
 
 Base target types
 ---
-[Target] - 
+[[Target]] - 
 
 SyncTarget - 
 
