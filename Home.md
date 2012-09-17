@@ -2,6 +2,8 @@ Principles
 ===
 [[Configuration]] - basic configuration instructions.
 
+[[UsingAnIoCPattern]] - information on using MetroLog an isolation of control (IoC) "mode".
+
 *Windows Store apps*: Recommendations are that you configure the [[WindowsStoreAppCrashHandler]], and set-up the `[[SQLiteTarget]]`. The `SQLiteTarget` has a routine that allows you to read previously written log files, package them as a text file and then share them over the Share charm.
 
 Targets
