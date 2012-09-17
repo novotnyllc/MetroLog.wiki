@@ -18,3 +18,4 @@ One option is to configure this target as only available in DEBUG builds, for ex
             LogManagerFactory.DefaultConfiguration.AddTarget(LogLevel.Trace, LogLevel.Fatal, new FileStreamingTarget());
         #endif
         }
+
