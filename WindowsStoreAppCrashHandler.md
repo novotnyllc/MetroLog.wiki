@@ -1,4 +1,4 @@
-The recommended behaviour of Windows Store apps is that if an exception occurs, the app is supposed to immediately close and redirect you to the Start screen. (The fact that the app has disappeared is supposed to tip the user off to the fact that something has happened.)
+The recommended behaviour of Windows Store apps is that if an exception occurs, the app is supposed to immediately close and redirect you to the Start screen. (The fact that the app has disappeared is supposed to tip the user off to the fact that an error has occurred.)
 
 The `GlobalCrashHandler` can be used to ensure that a FATAL log entry is written if an unhandled exception occurs.
 
