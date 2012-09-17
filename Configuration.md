@@ -39,3 +39,20 @@ Adding your own targets
 ---
 If you want to choose a target configuration outside of the [[DefaultConfiguration]], change the value of `DefaultConfiguration` before you load the first target.
 
+        public App()
+        {
+            this.InitializeComponent();
+            this.Suspending += OnSuspending;
+
+            // change the config...
+    #if DEBUG
+            LogManagerFactory.DefaultConfiguration.AddTarget(LogLevel.Trace, LogLevel.Fatal, new FileStreamingTarget());
+            LogManagerFactory.DefaultConfiguration.AddTarget(LogLevel.Trace, LogLevel.Fatal, new SQLiteTarget());
+    #else
+            LogManagerFactory.DefaultConfiguration.AddTarget(LogLevel.Warn, LogLevel.Fatal, new FileStreamingTarget());
+            LogManagerFactory.DefaultConfiguration.AddTarget(LogLevel.Info, LogLevel.Fatal, new SQLiteTarget());
+    #endif
+
+            // setup the global crash handler...
+            GlobalCrashHandler.Configure();
+        }
