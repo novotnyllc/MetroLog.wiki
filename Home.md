@@ -14,6 +14,8 @@ Most targets will also reference a session. This session is unique per run of th
 
 Targets
 ===
+*Review the [[Configuration]] page to learn how to add new targets and change from the [[DefaultConfiguration]].*
+
 `DebugTarget` - this target will write log entries to `Debug.WriteLine`. Note: if you're using the NuGet packages, this likely will not work as `Debug.WriteLine` is a no-op call in RELEASE builds. If you want to use this, you'll need to download the code and build a DEBUG version.
 
 `EtwTarget` - this target will write log entries to [[EventTracingForWindows]]. (All platforms.)
