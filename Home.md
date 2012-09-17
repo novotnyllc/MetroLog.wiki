@@ -2,7 +2,9 @@ Principles
 ===
 Configuration
 
-[[WindowsStoreAppCrashHandler]] - 
+Windows Store apps
+---
+Recommendations are that you configure the [[WindowsStoreAppCrashHandler]], and set-up the `[[SQLiteTarget]]`. The `SQLiteTarget` has a routine that allows you to read previously written log files, package them as a Zip file and then share them over the Share charm.
 
 Targets
 ===
