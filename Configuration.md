@@ -34,3 +34,8 @@ Log information when you need to:
 
 For Windows Store apps, you might want to configure the [[WindowsStoreAppCrashHandler]]. 
 You may also want to use the [[XamlExtensionMethods]].		
+
+Adding your own targets
+---
+If you want to choose a target configuration outside of the [[DefaultConfiguration]], change the value of `DefaultConfiguration` before you load the first target.
+
