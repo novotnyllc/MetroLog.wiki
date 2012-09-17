@@ -20,13 +20,13 @@ Targets
 
 Base target types
 ---
-[[Target]] - 
+`Target` - base implementation of a target. Typically you do not extend from these, but extend from `AsyncTarget` or `SyncTarget`.
 
-SyncTarget - 
+`AsyncTarget` - base implementation of a target where the intention is that the write operation is asynchronous (e.g. writing to a file, or network end-point).
 
-AsyncTarget -
+`SyncTarget` - base implementation of a target where the intention is that the write operation is synchronous.
 
-BufferedTarget - 
+`BufferedTarget` - base implementation of a target where entries are held in memory until they are flushed in a single operation. This class is most likely to be used with targets that write to a network location. In Windows Store apps, `BufferedTarget` instances are tracked and flushed when the app is suspended.
 
 `FileTargetBase` - base class for file targets (Windows Store apps only).
 
