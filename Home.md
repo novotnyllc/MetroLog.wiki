@@ -18,9 +18,9 @@ Targets
 
 `EtwTarget` - this target will write log entries to [[EventTracingForWindows]]. (All platforms.)
 
-`[[FileSnapshotTarget]]` - this target will create a single file per log event. By default, the standard configuration will create one of these for ERROR and FATAL levels. Errors are written to `~/LocalState/MetroLogs`. (Windows Store apps only.)
-
 `[[JsonPostTarget]]` - this target will collect and post log entries as JSON over HTTP. (All platforms.)
+
+`[[FileSnapshotTarget]]` - this target will create a single file per log event. By default, the standard configuration will create one of these for ERROR and FATAL levels. Errors are written to `~/LocalState/MetroLogs`. (Windows Store apps only.)
 
 `[[FileStreamingTarget]]` -  this target will stream log entries into a single file. (Windows Store apps only.)
 
