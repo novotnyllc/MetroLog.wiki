@@ -32,5 +32,5 @@ Log information when you need to:
 			}
         }
 
-For Windows Store apps, you might want to configure the [WindowsStoreAppCrashHandler](https://github.com/mbrit/MetroLog/wiki/WindowsStoreAppCrashHandler). 
-You may also want to use the [XamlExtensionMethods](https://github.com/mbrit/MetroLog/wiki/XamlExtensionMethods).		
+For Windows Store apps, you might want to configure the [[WindowsStoreAppCrashHandler]]. 
+You may also want to use the [[XamlExtensionMethods]].		
