@@ -24,7 +24,7 @@ Targets
 
 `[[FileStreamingTarget]]` -  this target will stream log entries into a single file. (Windows Store apps only.)
 
-`[[SQLiteTarget]]` - this target will stream log entries into a local SQLite database. (Windows Store apps only.)
+`[[SQLiteTarget]]` - this target will stream log entries into a local SQLite database. The SQLite target is highly recommended for Windows Store apps. (Windows Store apps only.)
 
 Base target types
 ---
