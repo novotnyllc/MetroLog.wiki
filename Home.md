@@ -6,6 +6,12 @@ Principles
 
 *Windows Store apps*: Recommendations are that you configure the [[WindowsStoreAppCrashHandler]], and set-up the `[[SQLiteTarget]]`. The `SQLiteTarget` has a routine that allows you to read previously written log files, package them as a text file and then share them over the Share charm.
 
+Sequencing
+===
+Due to the nature of the TPL, we cannot guarantee the order in which entries are written into logs. Use the sequence number of entries (usually the first value) to dereference the actual order in which entries were queues for writing.
+
+Most targets will also reference a session. This session is unique per run of the application.
+
 Targets
 ===
 `DebugTarget` - this target will write log entries to `Debug.WriteLine`. Note: if you're using the NuGet packages, this likely will not work as `Debug.WriteLine` is a no-op call in RELEASE builds. If you want to use this, you'll need to download the code and build a DEBUG version.
