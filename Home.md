@@ -10,7 +10,7 @@ Sequencing
 ===
 Due to the nature of the TPL, we cannot guarantee the order in which entries are written into logs. Use the sequence number of entries (usually the first value) to dereference the actual order in which entries were queues for writing.
 
-Most targets will also reference a session. This session is unique per run of the application.
+Most targets will also reference a session. This session is unique per run of the application. See [[SessionsAndEnvironments]].
 
 Targets
 ===
