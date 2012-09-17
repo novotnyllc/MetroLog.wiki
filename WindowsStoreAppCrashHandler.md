@@ -11,4 +11,4 @@ The `GlobalCrashHandler` can be used to ensure that a FATAL log entry is written
             GlobalCrashHandler.Configure();
         }
 
-The operation of this method is to: write a FATAL entry, wait until all of the targets have finished writing, then `Application.Exit` is called.
+The operation of this method is to: write a FATAL entry, wait until all of the targets have finished writing, then call `Application.Exit`.
