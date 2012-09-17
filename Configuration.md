@@ -20,7 +20,7 @@ Log information when you need to:
             if (this.Log.IsDebugEnabled)
                 this.Log.Debug("I can also format {0}.", "strings");
 
-            // formatting...
+            // errors...
 			try
 			{
 				this.DoMagic();
