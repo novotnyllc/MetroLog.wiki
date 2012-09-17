@@ -49,7 +49,7 @@ If you want to choose a target configuration outside of the [[DefaultConfigurati
             LogManagerFactory.DefaultConfiguration.AddTarget(LogLevel.Trace, LogLevel.Fatal, new FileStreamingTarget());
             LogManagerFactory.DefaultConfiguration.AddTarget(LogLevel.Trace, LogLevel.Fatal, new SQLiteTarget());
     #else
-            LogManagerFactory.DefaultConfiguration.AddTarget(LogLevel.Warn, LogLevel.Fatal, new FileStreamingTarget());
+            LogManagerFactory.DefaultConfiguration.AddTarget(LogLevel.Info, LogLevel.Fatal, new FileStreamingTarget());
             LogManagerFactory.DefaultConfiguration.AddTarget(LogLevel.Info, LogLevel.Fatal, new SQLiteTarget());
     #endif
 
