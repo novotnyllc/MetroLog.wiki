@@ -4,6 +4,6 @@ By default, the following targets are created:
 
 * `EtwTarget` - this target uses [[EventTrackingForWindows]]. Bound to TRACE through to FATAL by default. Applies to all platforms.
 
-* `[[FileSnapshotTarget]]` - creates a single file per log message. Bound to ERROR and FATAL by default. Applies to Windows Store apps only.
+* [[FileSnapshotTarget]] - creates a single file per log message. Bound to ERROR and FATAL by default. Applies to Windows Store apps only.
 
 See [[Configuration]] for help with configuration.
